@@ -1,2 +1,2 @@
-# Deathly-Debuggers
-Problem Statement: “Student academic data is scattered across multiple portals — attendance, marks, notices, and timetable are separate, causing confusion and delays.”  Proposed Solution: “A single web platform with a unified dashboard for attendance, marks, timetable, notices, and profile for a smooth student experience.”
+# DIGIDARSHAN
+Problem Statement: “Pilgrim Safety and Crowd Management System - Developed as part of Smart India Hackathon (Internal Round) with team-based problem analysis,Proposed a QR-based entry and exit mechanism to monitor crowd flow by incrementing count on entry and decrementing on exit."
